@@ -312,6 +312,16 @@
       ]
     },
     {
+      "name": "Vector Search Sandbox",
+      "type": "Learning prototype",
+      "description": "Small Python prototype to learn the retrieval fundamentals behind RAG: a deterministic hashing-based text embedding (MD5 bucketing of word counts, L2-normalized, so results are reproducible across runs) indexed and searched with FAISS using inner-product (cosine) similarity. Lexical rather than semantic, built to understand how embeddings and vector indexes work before relying on pretrained models like SentenceTransformers.",
+      "tech_stack": [
+        "Python",
+        "FAISS",
+        "NumPy"
+      ]
+    },
+    {
       "name": "Forno Roma",
       "type": "App Academy project",
       "url": "https://fornoroma.ihorlazarkov-swe.in/",
