@@ -167,11 +167,28 @@ const getHandler: Record<
   },
   "/api/cdn/il-agent": (stream, _headers, corsHeaders) => {
     const filePath = path.join(process.cwd(), 'cdn/il-widget.js');
-    stream.respondWithFile(filePath, {
-      ...corsHeaders,
-      'content-type': 'text/javascript; charset=utf-8',
-      [constants.HTTP2_HEADER_STATUS]: 200,
-    });
+
+    function onError(err: NodeJS.ErrnoException) {
+      process.stderr.write(JSON.stringify(err))
+      // stream.respond() can throw if the stream has been destroyed by
+      // the other side.
+      if (err.code === 'ENOENT') {
+        stream.respond({ ...corsHeaders, ':status': 404 });
+      } else {
+        stream.respond({ ...corsHeaders, ':status': 500 });
+      }
+      stream.end();
+    }
+
+    stream.respondWithFile(
+      filePath,
+      {
+        ...corsHeaders,
+        'content-type': 'text/javascript; charset=utf-8',
+        [constants.HTTP2_HEADER_STATUS]: 200,
+      },
+      { onError }
+    );
   },
   BAD_REQUEST: (stream, _headers, corsHeaders) => {
     stream.respond({
