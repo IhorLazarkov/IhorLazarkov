@@ -64,7 +64,7 @@ function App() {
       </section>
 
       {/* About me section */}
-      
+
       <section ref={aboutRef} id="about" className="article">
         <span>About Me</span>
         <p>I am a Senior SDET & Automation Architect focused on building cost-effective, scalable, and high-performance automation ecosystems. I have built my expertise over 18 years in the software production business.</p>
@@ -72,13 +72,18 @@ function App() {
         <p><b>In the past</b> I architected testing software for distributed systems at Edward Jones, Cisco Meraki and EPAM Systems, focusing on infrastructure integration, CI/CD, and advocating for quality engineering principles.</p>
         <p>In my spare time, I am an active runner in the adidas runners community and enjoy spending time with my family: playing games, watching movies, and engaging in outdoor activities.</p>
       </section>
-              <div style={{
-          display: "flex",
-          gap: "1em",
-          alignItems: "baseline",
-        }}>
-          <div>
-            <a href="mailto:ilazarkov@gmail.com" style={{
+      <div style={{
+        display: "flex",
+        gap: "1em",
+        alignItems: "baseline",
+      }}>
+        <div>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my github profile"
+            href='https://scheduler.zoom.us/ihor-lazarkov/30-min-meeting'
+            style={{
               display: "flex",
               alignItems: "center",
               justifyContent: "space-between",
@@ -90,41 +95,42 @@ function App() {
               borderRadius: "20px",
               textDecoration: "none",
               color: "inherit"
-            }}>
-              <span>Email me</span>
-              <svg xmlns="http://www.w3.org/2000/svg"
-                height="24px"
-                width="24px"
-                viewBox="0 -960 960 960"
-                style={{
-                  cursor: "pointer",
-                  fill: "var(--secondary-text)",
-                }}>
-                <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z" />
-              </svg>
-            </a>
-          </div>
-          <div className="media-icons">
-            <a
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Visit my github profile"
-              href="https://github.com/ihorLazarkov">
-              <FontAwesomeIcon icon={faGithub} />
-            </a>
-            <a
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Visit my linkedin page"
-              href="https://linkedin.com/in/ihorlazarkov">
-              <FontAwesomeIcon icon={faLinkedinIn} />
-            </a>
-            <svg xmlns="http://www.w3.org/2000/svg"
-              height="24px" viewBox="0 -960 960 960"
-              width="24px">
-              <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg>
-          </div>
+            }}>Book a meeting</a>
         </div>
+        <div className="media-icons">
+          <a href="mailto:ilazarkov@gmail.com">
+            {/* <span>Email me</span> */}
+            <svg xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              width="24px"
+              viewBox="0 -960 960 960"
+              style={{
+                cursor: "pointer",
+                fill: "var(--secondary-text)",
+              }}>
+              <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z" />
+            </svg>
+          </a>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my github profile"
+            href="https://github.com/ihorLazarkov">
+            <FontAwesomeIcon icon={faGithub} />
+          </a>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my linkedin page"
+            href="https://linkedin.com/in/ihorlazarkov">
+            <FontAwesomeIcon icon={faLinkedinIn} />
+          </a>
+          <svg xmlns="http://www.w3.org/2000/svg"
+            height="24px" viewBox="0 -960 960 960"
+            width="24px">
+            <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg>
+        </div>
+      </div>
     </header>
     <main>
 
