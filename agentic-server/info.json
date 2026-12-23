@@ -411,6 +411,13 @@
     {
       "name": "Java Engineer",
       "dates": "Oct 2025 - Dec 2025"
+    },
+    {
+      "name": "Testing in the Age of Agents",
+      "provider": "JavaScript.ninja (author: Illya Klymov)",
+      "dates": "Completed Nov 2026",
+      "certificate_id": "JSN-ZN5N-7V2R-P4EE",
+      "description": "Course on testing software when code is increasingly written by AI agents: tests as specifications for agents, reviewing agent-written tests, unit, integration and E2E testing, mutation and property-based testing, flaky tests, and CI integration."
     }
   ],
   "awards": [
